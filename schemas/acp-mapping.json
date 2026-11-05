@@ -1,0 +1,246 @@
+{
+  "spec_id": "PP-SPEC-102",
+  "version": "0.1.0",
+  "date": "2026-11-05",
+  "author": "Craig Thomas Ellrod",
+  "orcid": "0009-0004-1058-7666",
+  "licensor": "Craig Thomas Ellrod (Proof Protocol)",
+  "target": {
+    "framework": "Agentic Commerce Protocol",
+    "versions": [
+      "2026-04-17",
+      "unreleased@2026-11-05"
+    ],
+    "repo": "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol"
+  },
+  "verdict": "ACP provides transaction integrity, not proof of efficacy; product claims in feeds are self-attested with no field for proof",
+  "controls": [
+    {
+      "id": "C01",
+      "name": "Bearer token auth"
+    },
+    {
+      "id": "C02",
+      "name": "Request Signature over canonical JSON"
+    },
+    {
+      "id": "C03",
+      "name": "Timestamp freshness"
+    },
+    {
+      "id": "C04",
+      "name": "Idempotency-Key"
+    },
+    {
+      "id": "C05",
+      "name": "Delegated vault token Allowance"
+    },
+    {
+      "id": "C06",
+      "name": "risk_signals"
+    },
+    {
+      "id": "C07",
+      "name": "3DS2 delegate authentication"
+    },
+    {
+      "id": "C08",
+      "name": "Capability negotiation / interventions"
+    },
+    {
+      "id": "C09",
+      "name": "requires_buyer_review / requires_buyer_input"
+    },
+    {
+      "id": "C10",
+      "name": "Webhook HMAC"
+    },
+    {
+      "id": "C11",
+      "name": "Affiliate attribution token"
+    },
+    {
+      "id": "C12",
+      "name": "Intent Traces"
+    },
+    {
+      "id": "C13",
+      "name": "Orders / fulfillments / adjustments"
+    },
+    {
+      "id": "C14",
+      "name": "Product feeds / discovery"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G1",
+      "shortfall": "No mandate fidelity: allowance bounds amount, merchant, session and time, not what is bought",
+      "acp_controls": [
+        "C05"
+      ],
+      "pp_methods": [
+        "Proof of Delegation",
+        "Time-anchored mandate commitment"
+      ],
+      "tests": [
+        "ACP-T03",
+        "ACP-T04"
+      ]
+    },
+    {
+      "id": "G2",
+      "shortfall": "Self-attestation: risk_signals, intent_trace, order state and affiliate claims are asserted by the interested party",
+      "acp_controls": [
+        "C06",
+        "C11",
+        "C12",
+        "C13"
+      ],
+      "pp_methods": [
+        "Proof of Efficacy",
+        "Proof of Attribution"
+      ],
+      "tests": [
+        "ACP-T08",
+        "ACP-T10",
+        "ACP-T11",
+        "ACP-T16"
+      ]
+    },
+    {
+      "id": "G3",
+      "shortfall": "Signature only SHOULD on checkout and delegate payment; algorithms out-of-band; skew unspecified",
+      "acp_controls": [
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "pp_methods": [
+        "Proof of Capture"
+      ],
+      "tests": [
+        "ACP-T06",
+        "ACP-T07",
+        "ACP-T13"
+      ]
+    },
+    {
+      "id": "G4",
+      "shortfall": "No declared boundary of permitted agent actions",
+      "acp_controls": [
+        "C08"
+      ],
+      "pp_methods": [
+        "Exclusionary homomorphism",
+        "Proof of Conduct",
+        "Proof of Restraint"
+      ],
+      "tests": [
+        "ACP-T01",
+        "ACP-T02",
+        "ACP-T04"
+      ]
+    },
+    {
+      "id": "G5",
+      "shortfall": "No capture-time fidelity on product feeds and merchant markdown messages",
+      "acp_controls": [
+        "C14"
+      ],
+      "pp_methods": [
+        "Fidelity at capture"
+      ],
+      "tests": [
+        "ACP-T01",
+        "ACP-T02"
+      ]
+    },
+    {
+      "id": "G6",
+      "shortfall": "Human-in-the-loop asserted, not evidenced",
+      "acp_controls": [
+        "C08",
+        "C09"
+      ],
+      "pp_methods": [
+        "Proof of Delegation (approval binding)"
+      ],
+      "tests": [
+        "ACP-T09"
+      ]
+    },
+    {
+      "id": "G7",
+      "shortfall": "Capability downgrade acknowledged, not tested",
+      "acp_controls": [
+        "C08"
+      ],
+      "pp_methods": [
+        "Proof of Efficacy",
+        "ProofSwarm: The Dead Canary Protocol (PP-SPEC-077)"
+      ],
+      "tests": [
+        "ACP-T05",
+        "ACP-T13"
+      ]
+    },
+    {
+      "id": "G8",
+      "shortfall": "No outcome verification against intent",
+      "acp_controls": [
+        "C13"
+      ],
+      "pp_methods": [
+        "Proof of State",
+        "Proof of Response",
+        "Proof of Recovery"
+      ],
+      "tests": [
+        "ACP-T03",
+        "ACP-T12"
+      ]
+    },
+    {
+      "id": "G9",
+      "shortfall": "No cross-hop correlation identifier",
+      "acp_controls": [],
+      "pp_methods": [
+        "Proof Correlation ID (PCID)",
+        "Trashbit encoding"
+      ],
+      "tests": []
+    },
+    {
+      "id": "G10",
+      "shortfall": "Conformance is functional, not adversarial",
+      "acp_controls": [],
+      "pp_methods": [
+        "Reproof (PP-SPEC-081)",
+        "Proof of Reproduction",
+        "Proof of Coverage"
+      ],
+      "tests": [
+        "all"
+      ]
+    },
+    {
+      "id": "G11",
+      "shortfall": "Product claims are marketing: Product and Variant are closed schemas with seller-written description only; no field can carry an independently proven claim",
+      "acp_controls": [
+        "C14"
+      ],
+      "pp_methods": [
+        "Proof of Efficacy (PP-SPEC-077)",
+        "PP-SPEC-103 Part A proof_claims",
+        "Reproof (PP-SPEC-081)"
+      ],
+      "tests": [
+        "ACP-T14",
+        "ACP-T15",
+        "ACP-T16"
+      ]
+    }
+  ],
+  "interface": "PP-SPEC-103"
+}
