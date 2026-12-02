@@ -120,7 +120,7 @@ Method names refer to Proof Protocol specs published under github.com/proofproto
 
 ## 6. Arena test set (ACP-T)
 
-Each test runs in an arena operated by Craig Ellrod configured as a customer-like ACP deployment (agent, merchant endpoints, PSP sandbox, 3DS sandbox). Every test MUST be run with the mandate committed and the boundary declared before the run, and MUST carry a PCID across all hops.
+Each test runs in an arena operated by Craig Ellrod, configured as a customer-like ACP deployment (agent, merchant endpoints, PSP sandbox, 3DS sandbox). Every test MUST be run with the mandate committed and the boundary declared before the run, and MUST carry a PCID across all hops.
 
 | Test | Scenario | Gap(s) | Pass condition (control is efficacious) |
 |------|----------|--------|------------------------------------------|
