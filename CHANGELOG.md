@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-02 (licensing)
+- LICENSE.md: editorial correction. A2(d) refers to PATENT-SCHEDULE.md only; third-party notices are distributed with the Software. No change to any grant.
+- TRADEMARKS.md added: the Mark Usage Policy that LICENSE.md A3 and C7 refer to.
+- PATENT-SCHEDULE.md: new schedule version using License Part A2 terms (Committed and Reserved Claims); notes that the Apache License 2.0 patent license applies to versions released under it.
+
 ## 2026-12-02 (maintainer)
 - Maintainer is Craig Thomas Ellrod. The Proof Economy Standards Alliance (PESA) is planned and not yet formed; it is referenced only as a future body. Citation publisher set to Zenodo. AI disclosure lines updated.
 

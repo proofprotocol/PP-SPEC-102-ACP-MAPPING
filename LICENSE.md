@@ -57,7 +57,7 @@ The text of the Specifications is licensed under the Creative Commons Attributio
 
 (c) **Defensive Termination.** The commitment terminates as to You if You or Your affiliate asserts a patent claim against Licensor, or against any party for making or using a Conforming Implementation, alleging infringement relating to the Specifications or to Proofs.
 
-(d) **Schedule.** PATENT-SCHEDULE.md and its machine-readable copy patent_schedule.json list the Committed Claims and Reserved Claims for each Specification version. If they conflict, PATENT-SCHEDULE.md controls.
+(d) **Schedule.** PATENT-SCHEDULE.md lists the Committed Claims and Reserved Claims for each Specification version.
 
 (e) **Sole patent terms.** For Specification versions licensed under CC BY 4.0, this commitment is the only patent permission Licensor grants. No patent license is granted by implication, estoppel or otherwise. For earlier versions licensed under the Apache License, Version 2.0, A6 applies.
 
@@ -133,7 +133,7 @@ If You run the Software in Your own environment:
 
 ### B6. Third-Party Components
 
-The Software may include third-party components licensed under their own terms, listed in THIRD-PARTY-NOTICES. Those terms govern those components.
+The Software may include third-party components licensed under their own terms, listed in the third-party notices distributed with the Software. Those terms govern those components.
 
 ### B7. Updates and Support
 
@@ -252,11 +252,11 @@ Licensor may publish new versions of this License. Each Specification version an
 | LICENSE-APACHE-2.0.md | Apache License, Version 2.0, full text (Specification versions before October 23, 2026, A6) |
 | ETHICS.md | Proof Economy Code of Ethics and Licensor ethics commitments |
 | NOTICE.md | Inventor attribution, ORCID, Zenodo DOIs |
-| PATENT-SCHEDULE.md / patent_schedule.json | Committed and Reserved Claims per Specification version |
-| TRADEMARKS.md / Mark Usage Policy | Use of Marks and conformance claims |
+| PATENT-SCHEDULE.md | Committed and Reserved Claims per Specification version |
+| TRADEMARKS.md (Mark Usage Policy) | Use of Marks and conformance claims |
 | CONTRIBUTING.md | DCO and contributor patent commitment |
 | AI_DISCLOSURE.md / ai_disclosure.json | AI and human contribution declarations |
-| THIRD-PARTY-NOTICES | Third-party components in the Software |
+| Third-party notices (distributed with the Software) | Third-party components in the Software |
 | Free Tier documentation | Free Tier Entitlement, limits and Proof labeling |
 | Order Form / MSA | Commercial Edition terms |
 | Privacy Policy | Personal data handling |
