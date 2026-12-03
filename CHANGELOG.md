@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-02 (CC BY 4.0 release)
+- LICENSE.md A6: the Apache-to-CC BY cut-over for each Specification is its first CC BY 4.0 release named in CHANGELOG.md, not a single date.
+
 ## 2026-12-02 (licensing)
 - LICENSE.md: editorial correction. A2(d) refers to PATENT-SCHEDULE.md only; third-party notices are distributed with the Software. No change to any grant.
 - TRADEMARKS.md added: the Mark Usage Policy that LICENSE.md A3 and C7 refer to.
