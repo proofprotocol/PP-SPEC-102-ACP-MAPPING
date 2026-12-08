@@ -2,11 +2,11 @@
 spec_id: PP-SPEC-102
 title: "Proof Protocol Framework Mapping: Agentic Commerce Protocol (ACP)"
 status: draft
-version: 0.1.0
+version: "0.2.0"
 date: 2026-11-05
 author: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666)
 licensor: Craig Thomas Ellrod (Proof Protocol)
-license: Proof Protocol License 1.1 (spec text CC BY 4.0)
+license: CC-BY-4.0
 target_framework: Agentic Commerce Protocol
 target_versions: ["2026-04-17", "unreleased@2026-11-05"]
 target_repo: https://github.com/agentic-commerce-protocol/agentic-commerce-protocol
@@ -14,6 +14,9 @@ machine_readable: schemas/acp-mapping.json
 ---
 
 # PP-SPEC-102: Proof Protocol Mapping for the Agentic Commerce Protocol (ACP)
+
+<!-- DRAFT-BANNER -->
+> **DRAFT, under revision (December 7, 2026).** This specification is being corrected. Do not implement against this version until this notice is removed.
 
 The Proof Economy and Proof of Efficacy originate with Craig Thomas Ellrod. This document is part of the Proof Protocol.
 
@@ -154,7 +157,7 @@ The interface is specified separately in **PP-SPEC-103: Proof Protocol Binding f
 ## 9. Contribution boundary
 
 - **Contributed to ACP (under the ACP CLA, Apache 2.0):** only the text of any SEP or pull request actually submitted, scoped to the extension envelope. The ACP CLA patent grant covers claims necessarily infringed by the contribution itself, so the envelope is kept method-free.
-- **Held under the Proof Protocol License:** this mapping, the arena test set, and every Proof Protocol method named in Section 5.
+- **Reserved by Craig Thomas Ellrod (no patent rights granted):** this mapping, the arena test set, and every Proof Protocol method named in Section 5.
 
 ## 10. References
 

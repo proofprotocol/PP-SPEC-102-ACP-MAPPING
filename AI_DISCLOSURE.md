@@ -47,3 +47,7 @@ Machine-readable form: [ai_disclosure.json](ai_disclosure.json), conforming to P
 - Gap list G1 to G11
 - Test set ACP-T01 to ACP-T16
 - Method assignments in Section 5
+
+## 2026-12-07: Cleanup
+
+The license references, DRAFT notice and changelog in this release were edited (LICENSE.md is the unmodified CC BY 4.0 legal code) with AI assistance (Claude, Anthropic) at the direction of Craig Thomas Ellrod, who reviewed them.

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use or reference this work, cite it as below and attribute Craig Thomas Ellrod and Proof Protocol (see NOTICE.md)."
 title: "Proof Protocol Mapping: Agentic Commerce Protocol (ACP) (PP-SPEC-102)"
-version: 0.1.0
-date-released: 2026-11-05
+version: "0.2.0"
+date-released: "2026-12-07"
 type: standard
 authors:
   - family-names: Ellrod

@@ -1,12 +1,15 @@
 # PP-SPEC-102: ACP Mapping
 
+<!-- DRAFT-BANNER -->
+> **DRAFT, under revision (December 7, 2026).** This specification is being corrected. Do not implement against this version until this notice is removed.
+
 > **Ownership and Attribution Notice**
 >
 > PP-SPEC-102 is authored by **Craig Thomas Ellrod** and published as part of **Proof Protocol**. Copyright (c) 2026 Craig Thomas Ellrod.
 >
 > Any use, implementation, derivative, citation, or incorporation of this work, in whole or in part, MUST attribute **Craig Thomas Ellrod and Proof Protocol**. See [NOTICE.md](NOTICE.md).
 >
-> Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 under Part A, which grants no patent rights. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+> Licensed under CC BY 4.0 (see LICENSE.md), which grants no patent rights. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 >
 > **Patents.** Patent terms are in [PATENT-SCHEDULE.md](PATENT-SCHEDULE.md). Claims not listed there are reserved by Craig Thomas Ellrod. Licensing: 1proofprotocol@gmail.com.
 
@@ -33,7 +36,7 @@ PP-SPEC-102 maps every control in the Agentic Commerce Protocol (ACP, maintained
 
 ## Status
 
-Draft 0.1.0 (2026-11-05). Targets ACP version 2026-04-17 and `unreleased/` at commit `7fdd78df677a`.
+Draft 0.2.0 (2026-12-07). Targets ACP version 2026-04-17 and `unreleased/` at commit `7fdd78df677a`.
 
 The Agentic Commerce Protocol is maintained by OpenAI and Stripe under the Apache License 2.0 at https://github.com/agentic-commerce-protocol/agentic-commerce-protocol. This repository is independent of the ACP project and is not endorsed by its maintainers.
 
